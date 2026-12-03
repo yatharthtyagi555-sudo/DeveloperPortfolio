@@ -1,0 +1,10 @@
+total 32
+drwxr-xr-x 2 yatharth yatharth 4096 Dec  3 14:31 .
+drwxr-xr-x 8 yatharth yatharth 4096 Dec  3 14:49 ..
+-rw-r--r-- 1 yatharth yatharth 3185 Dec  3 14:50 cpu_info.txt
+-rw-r--r-- 1 yatharth yatharth 1152 Dec  3 14:50 disk_info.txt
+-rw-r--r-- 1 yatharth yatharth    0 Dec  3 14:50 file_listing.txt
+-rw-r--r-- 1 yatharth yatharth  207 Dec  3 14:50 memory_info.txt
+-rw-r--r-- 1 yatharth yatharth  833 Dec  3 14:31 network_info.txt
+-rw-r--r-- 1 yatharth yatharth 2142 Dec  3 14:31 processes.txt
+-rw-r--r-- 1 yatharth yatharth  286 Dec  3 14:50 system_info.txt
