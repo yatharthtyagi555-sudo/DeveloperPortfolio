@@ -1,0 +1,12 @@
+=== System Report ===
+Date: Thu Dec  3 14:37:18 UTC 2026
+User: yatharth
+Host: Yatharth
+Uptime: up 1 hour, 25 minutes
+Disk:
+Filesystem      Size  Used Avail Use% Mounted on
+/dev/sdd       1007G  1.6G  955G   1% /
+Memory:
+               total        used        free      shared  buff/cache   available
+Mem:            11Gi       633Mi        10Gi        16Mi       322Mi        10Gi
+Swap:          3.0Gi          0B       3.0Gi
